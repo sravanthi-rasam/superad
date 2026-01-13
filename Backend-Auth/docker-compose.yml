@@ -6,7 +6,7 @@ services:
     container_name: auth-db
     restart: always
     environment:
-      MYSQL_ROOT_PASSWORD: root
+      MYSQL_ROOT_PASSWORD: Srav@2005
       MYSQL_DATABASE: AuthDb
     ports:
       - "3307:3306"

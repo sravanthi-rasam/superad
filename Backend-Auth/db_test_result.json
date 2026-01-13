@@ -12,4 +12,6 @@ Access denied
 Testing password: "1234"
 Access denied
 Could not connect with any common password.
-{"success":false}
+{
+    "success": false
+}
